@@ -1,0 +1,17 @@
+running develop
+/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:355: UserWarning: Unbuilt egg for hvdc-webrtc-gateway 0.0.1 (/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway)
+  self.local_index = Environment(self.shadow_path + sys.path)
+running egg_info
+writing hvdc_camera_flir.egg-info/PKG-INFO
+writing dependency_links to hvdc_camera_flir.egg-info/dependency_links.txt
+writing entry points to hvdc_camera_flir.egg-info/entry_points.txt
+writing requirements to hvdc_camera_flir.egg-info/requires.txt
+writing top-level names to hvdc_camera_flir.egg-info/top_level.txt
+reading manifest file 'hvdc_camera_flir.egg-info/SOURCES.txt'
+writing manifest file 'hvdc_camera_flir.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/lib/python3.10/site-packages/hvdc-camera-flir.egg-link (link to .)
+Installing flir_node script to /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/lib/hvdc_camera_flir
+
+Installed /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir
+running symlink_data

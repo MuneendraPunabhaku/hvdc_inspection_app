@@ -1,0 +1,9 @@
+source;share/hvdc_camera_flir/hook/pythonpath.ps1
+source;share/hvdc_camera_flir/hook/pythonpath.dsv
+source;share/hvdc_camera_flir/hook/pythonpath.sh
+source;share/hvdc_camera_flir/hook/ament_prefix_path.ps1
+source;share/hvdc_camera_flir/hook/ament_prefix_path.dsv
+source;share/hvdc_camera_flir/hook/ament_prefix_path.sh
+source;../../build/hvdc_camera_flir/share/hvdc_camera_flir/hook/pythonpath_develop.ps1
+source;../../build/hvdc_camera_flir/share/hvdc_camera_flir/hook/pythonpath_develop.dsv
+source;../../build/hvdc_camera_flir/share/hvdc_camera_flir/hook/pythonpath_develop.sh

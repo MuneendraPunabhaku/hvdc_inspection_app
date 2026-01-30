@@ -1,0 +1,240 @@
+[1.007s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[1.007s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffba47dde0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffba47d930>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffba47d930>>, mixin_verb=('build',))
+[1.823s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.824s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.824s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.824s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.824s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.824s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.824s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws'
+[1.825s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.825s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.826s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.826s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.826s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.826s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.826s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.826s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.826s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.865s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.866s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.866s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.866s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.866s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.867s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.867s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.867s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.867s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.868s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.868s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.868s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.868s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.868s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.869s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.869s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.869s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.869s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.869s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.869s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.869s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.870s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.870s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.870s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.870s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.870s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.870s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.870s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_bringup) by extensions ['ignore', 'ignore_ament_install']
+[1.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_bringup) by extension 'ignore'
+[1.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_bringup) by extension 'ignore_ament_install'
+[1.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_bringup) by extensions ['colcon_pkg']
+[1.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_bringup) by extension 'colcon_pkg'
+[1.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_bringup) by extensions ['colcon_meta']
+[1.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_bringup) by extension 'colcon_meta'
+[1.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_bringup) by extensions ['ros']
+[1.872s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_bringup) by extension 'ros'
+[1.881s] DEBUG:colcon.colcon_core.package_identification:Package 'src/hvdc_bringup' with type 'ros.ament_python' and name 'hvdc_bringup'
+[1.883s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_camera_flir) by extensions ['ignore', 'ignore_ament_install']
+[1.883s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_camera_flir) by extension 'ignore'
+[1.883s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_camera_flir) by extension 'ignore_ament_install'
+[1.883s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_camera_flir) by extensions ['colcon_pkg']
+[1.883s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_camera_flir) by extension 'colcon_pkg'
+[1.883s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_camera_flir) by extensions ['colcon_meta']
+[1.884s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_camera_flir) by extension 'colcon_meta'
+[1.884s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_camera_flir) by extensions ['ros']
+[1.884s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_camera_flir) by extension 'ros'
+[1.887s] DEBUG:colcon.colcon_core.package_identification:Package 'src/hvdc_camera_flir' with type 'ros.ament_python' and name 'hvdc_camera_flir'
+[1.887s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_webrtc_gateway) by extensions ['ignore', 'ignore_ament_install']
+[1.887s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_webrtc_gateway) by extension 'ignore'
+[1.887s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_webrtc_gateway) by extension 'ignore_ament_install'
+[1.888s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_webrtc_gateway) by extensions ['colcon_pkg']
+[1.888s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_webrtc_gateway) by extension 'colcon_pkg'
+[1.888s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_webrtc_gateway) by extensions ['colcon_meta']
+[1.888s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_webrtc_gateway) by extension 'colcon_meta'
+[1.888s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_webrtc_gateway) by extensions ['ros']
+[1.888s] Level 1:colcon.colcon_core.package_identification:_identify(src/hvdc_webrtc_gateway) by extension 'ros'
+[1.890s] DEBUG:colcon.colcon_core.package_identification:Package 'src/hvdc_webrtc_gateway' with type 'ros.ament_python' and name 'hvdc_webrtc_gateway'
+[1.890s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.891s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.891s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.891s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.891s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.037s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.037s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.047s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install
+[2.048s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/jetson/Projects/hvdcrobot/ros2_ws/install
+[2.052s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 323 installed packages in /opt/ros/humble
+[2.055s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.174s] Level 5:colcon.colcon_core.verb:set package 'hvdc_bringup' build argument 'cmake_args' from command line to 'None'
+[2.175s] Level 5:colcon.colcon_core.verb:set package 'hvdc_bringup' build argument 'cmake_target' from command line to 'None'
+[2.175s] Level 5:colcon.colcon_core.verb:set package 'hvdc_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.175s] Level 5:colcon.colcon_core.verb:set package 'hvdc_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[2.175s] Level 5:colcon.colcon_core.verb:set package 'hvdc_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[2.175s] Level 5:colcon.colcon_core.verb:set package 'hvdc_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[2.175s] Level 5:colcon.colcon_core.verb:set package 'hvdc_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[2.175s] Level 5:colcon.colcon_core.verb:set package 'hvdc_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[2.175s] Level 5:colcon.colcon_core.verb:set package 'hvdc_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.175s] DEBUG:colcon.colcon_core.verb:Building package 'hvdc_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup', 'merge_install': False, 'path': '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/src/hvdc_bringup', 'symlink_install': True, 'test_result_base': None}
+[2.176s] Level 5:colcon.colcon_core.verb:set package 'hvdc_camera_flir' build argument 'cmake_args' from command line to 'None'
+[2.176s] Level 5:colcon.colcon_core.verb:set package 'hvdc_camera_flir' build argument 'cmake_target' from command line to 'None'
+[2.176s] Level 5:colcon.colcon_core.verb:set package 'hvdc_camera_flir' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.176s] Level 5:colcon.colcon_core.verb:set package 'hvdc_camera_flir' build argument 'cmake_clean_cache' from command line to 'False'
+[2.176s] Level 5:colcon.colcon_core.verb:set package 'hvdc_camera_flir' build argument 'cmake_clean_first' from command line to 'False'
+[2.176s] Level 5:colcon.colcon_core.verb:set package 'hvdc_camera_flir' build argument 'cmake_force_configure' from command line to 'False'
+[2.176s] Level 5:colcon.colcon_core.verb:set package 'hvdc_camera_flir' build argument 'ament_cmake_args' from command line to 'None'
+[2.177s] Level 5:colcon.colcon_core.verb:set package 'hvdc_camera_flir' build argument 'catkin_cmake_args' from command line to 'None'
+[2.177s] Level 5:colcon.colcon_core.verb:set package 'hvdc_camera_flir' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.177s] DEBUG:colcon.colcon_core.verb:Building package 'hvdc_camera_flir' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir', 'merge_install': False, 'path': '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/src/hvdc_camera_flir', 'symlink_install': True, 'test_result_base': None}
+[2.177s] Level 5:colcon.colcon_core.verb:set package 'hvdc_webrtc_gateway' build argument 'cmake_args' from command line to 'None'
+[2.177s] Level 5:colcon.colcon_core.verb:set package 'hvdc_webrtc_gateway' build argument 'cmake_target' from command line to 'None'
+[2.177s] Level 5:colcon.colcon_core.verb:set package 'hvdc_webrtc_gateway' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.178s] Level 5:colcon.colcon_core.verb:set package 'hvdc_webrtc_gateway' build argument 'cmake_clean_cache' from command line to 'False'
+[2.178s] Level 5:colcon.colcon_core.verb:set package 'hvdc_webrtc_gateway' build argument 'cmake_clean_first' from command line to 'False'
+[2.178s] Level 5:colcon.colcon_core.verb:set package 'hvdc_webrtc_gateway' build argument 'cmake_force_configure' from command line to 'False'
+[2.178s] Level 5:colcon.colcon_core.verb:set package 'hvdc_webrtc_gateway' build argument 'ament_cmake_args' from command line to 'None'
+[2.178s] Level 5:colcon.colcon_core.verb:set package 'hvdc_webrtc_gateway' build argument 'catkin_cmake_args' from command line to 'None'
+[2.178s] Level 5:colcon.colcon_core.verb:set package 'hvdc_webrtc_gateway' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.178s] DEBUG:colcon.colcon_core.verb:Building package 'hvdc_webrtc_gateway' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway', 'merge_install': False, 'path': '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/src/hvdc_webrtc_gateway', 'symlink_install': True, 'test_result_base': None}
+[2.178s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.182s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.183s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/src/hvdc_bringup' with build type 'ament_python'
+[2.184s] Level 1:colcon.colcon_core.shell:create_environment_hook('hvdc_bringup', 'ament_prefix_path')
+[2.199s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.199s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/hook/ament_prefix_path.ps1'
+[2.203s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/hook/ament_prefix_path.dsv'
+[2.207s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/hook/ament_prefix_path.sh'
+[2.210s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.210s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.221s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/src/hvdc_camera_flir' with build type 'ament_python'
+[2.222s] Level 1:colcon.colcon_core.shell:create_environment_hook('hvdc_camera_flir', 'ament_prefix_path')
+[2.222s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/hvdc_camera_flir/hook/ament_prefix_path.ps1'
+[2.224s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/hvdc_camera_flir/hook/ament_prefix_path.dsv'
+[2.225s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/hvdc_camera_flir/hook/ament_prefix_path.sh'
+[2.226s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.226s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.240s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/src/hvdc_webrtc_gateway' with build type 'ament_python'
+[2.241s] Level 1:colcon.colcon_core.shell:create_environment_hook('hvdc_webrtc_gateway', 'ament_prefix_path')
+[2.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/ament_prefix_path.ps1'
+[2.246s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/ament_prefix_path.dsv'
+[2.247s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/ament_prefix_path.sh'
+[2.250s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.250s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.055s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/src/hvdc_bringup'
+[3.057s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.057s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.896s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/src/hvdc_camera_flir'
+[3.897s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.898s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.713s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/src/hvdc_webrtc_gateway'
+[4.715s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.715s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.979s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/build --no-deps symlink_data
+[6.007s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/build --no-deps symlink_data
+[6.016s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir/build --no-deps symlink_data
+[7.494s] Level 1:colcon.colcon_core.shell:create_environment_hook('hvdc_bringup', 'pythonpath_develop')
+[7.495s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/share/hvdc_bringup/hook/pythonpath_develop.ps1'
+[7.497s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup' returned '0': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/build --no-deps symlink_data
+[7.508s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/share/hvdc_bringup/hook/pythonpath_develop.dsv'
+[7.512s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/share/hvdc_bringup/hook/pythonpath_develop.sh'
+[7.557s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup' for CMake module files
+[7.558s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup' for CMake config files
+[7.562s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/lib'
+[7.563s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/bin'
+[7.563s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/lib/pkgconfig/hvdc_bringup.pc'
+[7.563s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/lib/python3.10/site-packages'
+[7.564s] Level 1:colcon.colcon_core.shell:create_environment_hook('hvdc_bringup', 'pythonpath')
+[7.564s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/hook/pythonpath.ps1'
+[7.566s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/hook/pythonpath.dsv'
+[7.567s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/hook/pythonpath.sh'
+[7.569s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/bin'
+[7.569s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hvdc_bringup)
+[7.570s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/package.ps1'
+[7.574s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/package.dsv'
+[7.577s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/package.sh'
+[7.579s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/package.bash'
+[7.582s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/package.zsh'
+[7.584s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/colcon-core/packages/hvdc_bringup)
+[7.588s] Level 1:colcon.colcon_core.shell:create_environment_hook('hvdc_webrtc_gateway', 'pythonpath_develop')
+[7.589s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/pythonpath_develop.ps1'
+[7.592s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway' returned '0': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/build --no-deps symlink_data
+[7.594s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/pythonpath_develop.dsv'
+[7.597s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/pythonpath_develop.sh'
+[7.601s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway' for CMake module files
+[7.604s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway' for CMake config files
+[7.612s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib'
+[7.613s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/bin'
+[7.614s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/pkgconfig/hvdc_webrtc_gateway.pc'
+[7.615s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/python3.10/site-packages'
+[7.615s] Level 1:colcon.colcon_core.shell:create_environment_hook('hvdc_webrtc_gateway', 'pythonpath')
+[7.617s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/pythonpath.ps1'
+[7.620s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/pythonpath.dsv'
+[7.623s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/pythonpath.sh'
+[7.628s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/bin'
+[7.628s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hvdc_webrtc_gateway)
+[7.630s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/package.ps1'
+[7.632s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/package.dsv'
+[7.634s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/package.sh'
+[7.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/package.bash'
+[7.637s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/package.zsh'
+[7.639s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/colcon-core/packages/hvdc_webrtc_gateway)
+[7.640s] Level 1:colcon.colcon_core.shell:create_environment_hook('hvdc_camera_flir', 'pythonpath_develop')
+[7.641s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir/share/hvdc_camera_flir/hook/pythonpath_develop.ps1'
+[7.645s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir' returned '0': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir/build --no-deps symlink_data
+[7.646s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir/share/hvdc_camera_flir/hook/pythonpath_develop.dsv'
+[7.648s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir/share/hvdc_camera_flir/hook/pythonpath_develop.sh'
+[7.650s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir' for CMake module files
+[7.651s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir' for CMake config files
+[7.653s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/lib'
+[7.654s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/bin'
+[7.654s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/lib/pkgconfig/hvdc_camera_flir.pc'
+[7.654s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/lib/python3.10/site-packages'
+[7.655s] Level 1:colcon.colcon_core.shell:create_environment_hook('hvdc_camera_flir', 'pythonpath')
+[7.655s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/hvdc_camera_flir/hook/pythonpath.ps1'
+[7.657s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/hvdc_camera_flir/hook/pythonpath.dsv'
+[7.658s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/hvdc_camera_flir/hook/pythonpath.sh'
+[7.660s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/bin'
+[7.660s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hvdc_camera_flir)
+[7.661s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/hvdc_camera_flir/package.ps1'
+[7.663s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/hvdc_camera_flir/package.dsv'
+[7.664s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/hvdc_camera_flir/package.sh'
+[7.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/hvdc_camera_flir/package.bash'
+[7.667s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/hvdc_camera_flir/package.zsh'
+[7.667s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/share/colcon-core/packages/hvdc_camera_flir)
+[7.669s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[7.670s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[7.671s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[7.671s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[7.707s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[7.708s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[7.708s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[7.772s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[7.774s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/local_setup.ps1'
+[7.781s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/_local_setup_util_ps1.py'
+[7.787s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/setup.ps1'
+[7.794s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/local_setup.sh'
+[7.797s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/_local_setup_util_sh.py'
+[7.799s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/setup.sh'
+[7.809s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/local_setup.bash'
+[7.811s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/setup.bash'
+[7.817s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/local_setup.zsh'
+[7.819s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/setup.zsh'

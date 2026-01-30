@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+APP_ROOT="$HOME/Apps/hvdc_inspection_app"
+RUN_DIR="$APP_ROOT/app/run"
+LOG_DIR="$APP_ROOT/app/logs"
+CFG="$APP_ROOT/app/config/robot.yaml"
+
+mkdir -p "$RUN_DIR" "$LOG_DIR"
+
+echo "[hvdc-app] Starting HVDC Inspection App..."
+echo "[hvdc-app] Using config: $CFG"
+
+# 1) Apply GigE tuning (safe to run repeatedly)
+if [[ -f "$APP_ROOT/scripts/gige_tune.sh" ]]; then
+  bash "$APP_ROOT/scripts/gige_tune.sh" | tee -a "$LOG_DIR/gige_tune.log"
+fi
+
+# 2) Start ROS bringup (systemd preferred; fallback manual)
+if systemctl --user is-enabled hvdc-ros.service >/dev/null 2>&1; then
+  systemctl --user restart hvdc-ros.service
+else
+  echo "[hvdc-app] Starting ROS bringup (manual) ..."
+  source /opt/ros/humble/setup.bash
+  source "$APP_ROOT/ros2_ws/install/setup.bash" || true
+  nohup bash -lc "source /opt/ros/humble/setup.bash && source $APP_ROOT/ros2_ws/install/setup.bash && ros2 launch hvdc_bringup bringup.launch.py" \
+    >> "$LOG_DIR/ros_bringup.log" 2>&1 &
+  echo $! > "$RUN_DIR/ros.pid"
+fi
+
+# 3) Start gateway (FastAPI)
+if systemctl --user is-enabled hvdc-gateway.service >/dev/null 2>&1; then
+  systemctl --user restart hvdc-gateway.service
+else
+  echo "[hvdc-app] Starting gateway (manual) ..."
+  source "$APP_ROOT/services/gateway/.venv/bin/activate" || true
+  nohup bash -lc "cd $APP_ROOT/services/gateway && source .venv/bin/activate && uvicorn main:app --host 0.0.0.0 --port 8000" \
+    >> "$LOG_DIR/gateway.log" 2>&1 &
+  echo $! > "$RUN_DIR/gateway.pid"
+fi
+
+# 4) Start UI (Vite preview or dev; later we’ll build+serve)
+if systemctl --user is-enabled hvdc-ui.service >/dev/null 2>&1; then
+  systemctl --user restart hvdc-ui.service
+else
+  echo "[hvdc-app] Starting UI (manual) ..."
+  nohup bash -lc "cd $APP_ROOT/web/ui && npm run dev -- --host 0.0.0.0 --port 5173" \
+    >> "$LOG_DIR/ui.log" 2>&1 &
+  echo $! > "$RUN_DIR/ui.pid"
+fi
+
+echo ""
+echo "[hvdc-app] ✅ App started."
+echo "  UI:      http://<jetson-ip>:5173"
+echo "  Gateway: http://<jetson-ip>:8000/health"

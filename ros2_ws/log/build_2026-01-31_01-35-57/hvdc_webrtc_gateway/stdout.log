@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating hvdc_webrtc_gateway.egg-info
+writing hvdc_webrtc_gateway.egg-info/PKG-INFO
+writing dependency_links to hvdc_webrtc_gateway.egg-info/dependency_links.txt
+writing entry points to hvdc_webrtc_gateway.egg-info/entry_points.txt
+writing requirements to hvdc_webrtc_gateway.egg-info/requires.txt
+writing top-level names to hvdc_webrtc_gateway.egg-info/top_level.txt
+writing manifest file 'hvdc_webrtc_gateway.egg-info/SOURCES.txt'
+reading manifest file 'hvdc_webrtc_gateway.egg-info/SOURCES.txt'
+writing manifest file 'hvdc_webrtc_gateway.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/python3.10/site-packages/hvdc-webrtc-gateway.egg-link (link to .)
+Installing signaling_server script to /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/hvdc_webrtc_gateway
+Installing webrtc_gateway script to /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/hvdc_webrtc_gateway
+
+Installed /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway
+running symlink_data
+creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/ament_index
+creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/ament_index/resource_index
+creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/ament_index/resource_index/packages
+symbolically linking /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/resource/hvdc_webrtc_gateway -> /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/ament_index/resource_index/packages
+symbolically linking /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/package.xml -> /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway

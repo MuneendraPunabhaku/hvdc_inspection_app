@@ -1,0 +1,25 @@
+[3.480s] Invoking command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/build --no-deps symlink_data
+[4.250s] running develop
+[4.708s] running egg_info
+[4.708s] creating hvdc_bringup.egg-info
+[4.709s] writing hvdc_bringup.egg-info/PKG-INFO
+[4.709s] writing dependency_links to hvdc_bringup.egg-info/dependency_links.txt
+[4.710s] writing entry points to hvdc_bringup.egg-info/entry_points.txt
+[4.710s] writing requirements to hvdc_bringup.egg-info/requires.txt
+[4.710s] writing top-level names to hvdc_bringup.egg-info/top_level.txt
+[4.711s] writing manifest file 'hvdc_bringup.egg-info/SOURCES.txt'
+[4.717s] reading manifest file 'hvdc_bringup.egg-info/SOURCES.txt'
+[4.718s] writing manifest file 'hvdc_bringup.egg-info/SOURCES.txt'
+[4.724s] running build_ext
+[4.724s] Creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/lib/python3.10/site-packages/hvdc-bringup.egg-link (link to .)
+[4.727s] 
+[4.727s] Installed /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup
+[4.727s] running symlink_data
+[4.727s] creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/ament_index
+[4.727s] creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/ament_index/resource_index
+[4.728s] creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/ament_index/resource_index/packages
+[4.728s] symbolically linking /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/resource/hvdc_bringup -> /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/ament_index/resource_index/packages
+[4.728s] symbolically linking /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/package.xml -> /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup
+[4.728s] creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/launch
+[4.728s] symbolically linking /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/launch/bringup.launch.py -> /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/share/hvdc_bringup/launch
+[4.905s] Invoked command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup' returned '0': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/build --no-deps symlink_data

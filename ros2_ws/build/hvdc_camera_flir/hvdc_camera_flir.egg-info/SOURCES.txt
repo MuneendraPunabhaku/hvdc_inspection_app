@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+hvdc_camera_flir/__init__.py
+hvdc_camera_flir/flir_node.py
+hvdc_camera_flir.egg-info/PKG-INFO
+hvdc_camera_flir.egg-info/SOURCES.txt
+hvdc_camera_flir.egg-info/dependency_links.txt
+hvdc_camera_flir.egg-info/entry_points.txt
+hvdc_camera_flir.egg-info/requires.txt
+hvdc_camera_flir.egg-info/top_level.txt
+hvdc_camera_flir.egg-info/zip-safe
+resource/hvdc_camera_flir

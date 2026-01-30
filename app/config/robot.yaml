@@ -1,0 +1,29 @@
+robot:
+  name: "HVDC-Orin-Nano"
+  site: "Kolar"
+
+network:
+  nic_preferred: "eth0"
+  mtu: 9000
+
+camera:
+  type: "flir_gige"
+  topic_image: "/thermal/image_raw"
+  frame_id: "thermal_frame"
+  fps: 15.0
+  pixel_format: "Mono16"
+  exposure_auto: true
+  gain_auto: true
+  reconnect_sec: 3.0
+
+gateway:
+  host: "0.0.0.0"
+  port: 8000
+
+ui:
+  host: "0.0.0.0"
+  port: 5173
+
+storage:
+  root: "/home/jetson/Apps/hvdc_inspection_app/app/data"
+  retention_days: 30

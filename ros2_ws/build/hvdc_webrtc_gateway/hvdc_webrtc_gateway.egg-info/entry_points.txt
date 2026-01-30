@@ -1,0 +1,4 @@
+[console_scripts]
+signaling_server = hvdc_webrtc_gateway.signaling_server:main
+webrtc_gateway = hvdc_webrtc_gateway.webrtc_gateway:main
+

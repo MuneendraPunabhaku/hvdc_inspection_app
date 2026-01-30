@@ -1,0 +1,9 @@
+source;share/hvdc_webrtc_gateway/hook/pythonpath.ps1
+source;share/hvdc_webrtc_gateway/hook/pythonpath.dsv
+source;share/hvdc_webrtc_gateway/hook/pythonpath.sh
+source;share/hvdc_webrtc_gateway/hook/ament_prefix_path.ps1
+source;share/hvdc_webrtc_gateway/hook/ament_prefix_path.dsv
+source;share/hvdc_webrtc_gateway/hook/ament_prefix_path.sh
+source;../../build/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/pythonpath_develop.ps1
+source;../../build/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/pythonpath_develop.dsv
+source;../../build/hvdc_webrtc_gateway/share/hvdc_webrtc_gateway/hook/pythonpath_develop.sh

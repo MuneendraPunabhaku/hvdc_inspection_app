@@ -1,0 +1,3 @@
+[console_scripts]
+flir_node = hvdc_camera_flir.flir_node:main
+

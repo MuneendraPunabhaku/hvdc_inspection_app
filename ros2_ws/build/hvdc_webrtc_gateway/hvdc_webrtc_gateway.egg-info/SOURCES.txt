@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+hvdc_webrtc_gateway/__init__.py
+hvdc_webrtc_gateway/signaling_server.py
+hvdc_webrtc_gateway/webrtc_gateway.py
+hvdc_webrtc_gateway.egg-info/PKG-INFO
+hvdc_webrtc_gateway.egg-info/SOURCES.txt
+hvdc_webrtc_gateway.egg-info/dependency_links.txt
+hvdc_webrtc_gateway.egg-info/entry_points.txt
+hvdc_webrtc_gateway.egg-info/requires.txt
+hvdc_webrtc_gateway.egg-info/top_level.txt
+hvdc_webrtc_gateway.egg-info/zip-safe
+resource/hvdc_webrtc_gateway

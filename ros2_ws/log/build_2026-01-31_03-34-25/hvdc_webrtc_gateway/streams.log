@@ -1,0 +1,20 @@
+[3.740s] Invoking command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/build --no-deps symlink_data
+[4.554s] running develop
+[4.895s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:355: UserWarning: Unbuilt egg for hvdc-bringup 0.0.0 (/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup)
+[4.896s]   self.local_index = Environment(self.shadow_path + sys.path)
+[5.045s] running egg_info
+[5.049s] writing hvdc_webrtc_gateway.egg-info/PKG-INFO
+[5.049s] writing dependency_links to hvdc_webrtc_gateway.egg-info/dependency_links.txt
+[5.050s] writing entry points to hvdc_webrtc_gateway.egg-info/entry_points.txt
+[5.050s] writing requirements to hvdc_webrtc_gateway.egg-info/requires.txt
+[5.050s] writing top-level names to hvdc_webrtc_gateway.egg-info/top_level.txt
+[5.061s] reading manifest file 'hvdc_webrtc_gateway.egg-info/SOURCES.txt'
+[5.063s] writing manifest file 'hvdc_webrtc_gateway.egg-info/SOURCES.txt'
+[5.069s] running build_ext
+[5.082s] Creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/python3.10/site-packages/hvdc-webrtc-gateway.egg-link (link to .)
+[5.087s] Installing signaling_server script to /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/hvdc_webrtc_gateway
+[5.087s] Installing webrtc_gateway script to /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/hvdc_webrtc_gateway
+[5.088s] 
+[5.088s] Installed /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway
+[5.088s] running symlink_data
+[5.254s] Invoked command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway' returned '0': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_webrtc_gateway/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway/build --no-deps symlink_data

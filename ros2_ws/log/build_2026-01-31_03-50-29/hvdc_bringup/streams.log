@@ -1,0 +1,16 @@
+[3.645s] Invoking command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/build --no-deps symlink_data
+[4.541s] running develop
+[5.027s] running egg_info
+[5.028s] writing hvdc_bringup.egg-info/PKG-INFO
+[5.029s] writing dependency_links to hvdc_bringup.egg-info/dependency_links.txt
+[5.029s] writing entry points to hvdc_bringup.egg-info/entry_points.txt
+[5.031s] writing requirements to hvdc_bringup.egg-info/requires.txt
+[5.032s] writing top-level names to hvdc_bringup.egg-info/top_level.txt
+[5.038s] reading manifest file 'hvdc_bringup.egg-info/SOURCES.txt'
+[5.039s] writing manifest file 'hvdc_bringup.egg-info/SOURCES.txt'
+[5.046s] running build_ext
+[5.047s] Creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/lib/python3.10/site-packages/hvdc-bringup.egg-link (link to .)
+[5.049s] 
+[5.051s] Installed /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup
+[5.051s] running symlink_data
+[5.230s] Invoked command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup' returned '0': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_bringup/build --no-deps symlink_data

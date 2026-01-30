@@ -1,0 +1,19 @@
+[3.766s] Invoking command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir/build --no-deps symlink_data
+[4.632s] running develop
+[4.966s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:355: UserWarning: Unbuilt egg for hvdc-webrtc-gateway 0.0.1 (/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_webrtc_gateway)
+[4.966s]   self.local_index = Environment(self.shadow_path + sys.path)
+[5.117s] running egg_info
+[5.117s] writing hvdc_camera_flir.egg-info/PKG-INFO
+[5.117s] writing dependency_links to hvdc_camera_flir.egg-info/dependency_links.txt
+[5.118s] writing entry points to hvdc_camera_flir.egg-info/entry_points.txt
+[5.119s] writing requirements to hvdc_camera_flir.egg-info/requires.txt
+[5.119s] writing top-level names to hvdc_camera_flir.egg-info/top_level.txt
+[5.126s] reading manifest file 'hvdc_camera_flir.egg-info/SOURCES.txt'
+[5.128s] writing manifest file 'hvdc_camera_flir.egg-info/SOURCES.txt'
+[5.135s] running build_ext
+[5.135s] Creating /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/lib/python3.10/site-packages/hvdc-camera-flir.egg-link (link to .)
+[5.139s] Installing flir_node script to /home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/lib/hvdc_camera_flir
+[5.143s] 
+[5.144s] Installed /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir
+[5.144s] running symlink_data
+[5.332s] Invoked command in '/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir' returned '0': PYTHONPATH=/home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Apps/hvdc_inspection_app/ros2_ws/install/hvdc_camera_flir/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Apps/hvdc_inspection_app/ros2_ws/build/hvdc_camera_flir/build --no-deps symlink_data
